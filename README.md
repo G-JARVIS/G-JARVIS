@@ -144,32 +144,6 @@ AI-powered predictive maintenance platform that minimizes equipment downtime usi
 
 ---
 
-## 🌱 Farmer Assistance — AI Crop Advisory System
-
-Smart India Hackathon Prototype
-
-AI-powered mobile application providing personalized crop recommendations and agricultural guidance.
-
-### Features
-
-- Disease detection
-- Smart crop recommendation
-- Weather insights
-- AI chatbot
-- Fertilizer suggestions
-- Farmer-friendly interface
-
-**Tech Stack**
-
-- React Native (Expo)
-- FastAPI
-- Python
-- MongoDB
-- Supabase
-- Pinecone
-
----
-
 # 🏆 Achievements
 
 - 🏅 Top 10 Team — MumbaiHacks 2025
