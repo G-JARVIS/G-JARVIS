@@ -27,16 +27,6 @@ My work sits where **engineering, AI and design** meet:
 - 🧠 **Applied AI:** semantic search with embeddings and vector databases, plus multi-agent workflows
 - 🎨 **Design sense:** I prototype in Figma, so I think about the user before I write the first line of code
 
-Outside of coursework, I've worked in a collaborative development cell, interned as a UI/UX designer, and placed in the **Top 10% of the Healthcare domain at MumbaiHacks 2025**.
-
-| | |
-|---|---|
-| 🔭 **Building** | **UNIFY**, an AI-powered procurement intelligence platform (final-year major project) |
-| 🧠 **Focus** | Semantic search, embeddings, vector databases, multi-agent workflows |
-| 🌱 **Exploring** | RAG, AI agents, cloud deployment, system design |
-| 💼 **Open to** | Software Development, Full-Stack, AI/ML and Platform Engineering roles |
-
----
 
 ## 🛠️ Tech Stack
 
@@ -132,38 +122,6 @@ Worked on a private, confidential solution in the agri-tech domain as part of a 
 </td>
 </tr>
 </table>
-
----
-
-## 🚀 Featured Projects
-
-### 🏭 UNIFY: AI-Powered Procurement Intelligence Platform
-*Final-year major project*
-
-Semantically matches MSME capabilities with procurement opportunities and vendors.
-
-- Sentence-BERT embeddings and Pinecone vector search for semantic matching
-- Cosine-similarity matching, metadata filtering and ranking rebalancing
-- Modular CrewAI agent workflows served via FastAPI, backed by PostgreSQL
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Sentence-BERT](https://img.shields.io/badge/Sentence--BERT-blueviolet?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-0066FF?style=flat-square)
-![CrewAI](https://img.shields.io/badge/CrewAI-purple?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-### 🏥 PraxisGuard: Predictive Maintenance for Healthcare Equipment
-*MumbaiHacks 2025 · Top 10% in the Healthcare domain*
-
-- Collects simulated vibration and temperature sensor data, stores readings in MySQL and visualizes equipment status on a Streamlit dashboard
-- Three-agent workflow (Sensor, Logistics, Contingency) for predictive maintenance and failure-response scenarios
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI-Agents-purple?style=flat-square)
 
 ---
 
