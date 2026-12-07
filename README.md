@@ -165,18 +165,6 @@ Semantically matches MSME capabilities with procurement opportunities and vendor
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI-Agents-purple?style=flat-square)
 
-### 🎓 RecruitXchange: Campus Placement & Career Management Platform
-*MERN stack*
-
-- Serves students, recruiters and placement officers with JWT authentication and role-based access control
-- Placement-drive approval workflows, dynamic eligibility checks (CGPA, branch, backlogs), application tracking, aptitude assessments and resume/profile management
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
 ---
 
 ## 🤝 Let's Connect
