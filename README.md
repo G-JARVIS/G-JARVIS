@@ -174,24 +174,6 @@ Worked on a private, confidential solution in the agri-tech domain as part of a 
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=G-JARVIS&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub Trophies"/>
-</p>
-
-<!-- 🐍 Contribution snake: needs .github/workflows/snake.yml in this repo (see below) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/G-JARVIS/G-JARVIS/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/G-JARVIS/G-JARVIS/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/G-JARVIS/G-JARVIS/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 ## 🤝 Let's Connect
 
 <p align="center">
