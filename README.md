@@ -31,7 +31,7 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a **Full-Stack Developer** and **AI/ML enthusiast** who enjoys turning real-world problems into clean, scalable products. I'm a final-year **B.Tech Computer Engineering** student at **K J Somaiya School of Engineering, Mumbai** (GPA **8.63**), with **Honors in Data Science & Analytics** (CGPA **9.5**).
+I'm a **Full-Stack Developer** and **AI/ML enthusiast** who enjoys turning real-world problems into clean, scalable products. I'm a final-year **B.Tech Computer Engineering** student at **K J Somaiya School of Engineering, Mumbai** (GPA **8.81**), with **Honors in Data Science & Analytics** (CGPA **9.5**).
 
 My work sits where **engineering, AI and design** meet:
 
