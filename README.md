@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech-Computer%20Engineering-2c5364?style=flat-square"/>
-  <img src="https://img.shields.io/badge/GPA-8.63-203a43?style=flat-square"/>
+  <img src="https://img.shields.io/badge/GPA-8.81-203a43?style=flat-square"/>
   <img src="https://img.shields.io/badge/Honors%20in%20DS%20%26%20Analytics-CGPA%209.5-0f2027?style=flat-square"/>
   <img src="https://img.shields.io/badge/MumbaiHacks%202025-Top%2010%25-36BCF7?style=flat-square"/>
 </p>
